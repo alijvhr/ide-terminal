@@ -1,13 +1,13 @@
 {
   "name": "@alijvhr/ide-terminal",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "xterm.js terminal tabs shared by CodeNow and ControlNow: tab strip with a new-terminal menu, tools, phone key row with Ctrl/Alt modifiers, paste, snippets, theme, font size and touch selection.",
   "private": true,
   "type": "module",
   "exports": { ".": "./src/index.js", "./style.css": "./src/terminal.css" },
   "scripts": { "test": "node --test \"src/*.test.js\"" },
   "peerDependencies": {
-    "@xterm/addon-fit": "^0.10.0",
-    "@xterm/xterm": "^5.5.0"
+    "@xterm/addon-fit": "^0.10.0 || ^0.11.0",
+    "@xterm/xterm": "^5.5.0 || ^6.0.0"
   }
 }

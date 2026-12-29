@@ -5,6 +5,8 @@ const palette = {
     blue: ['-blue', '#88a9df'], magenta: ['-magenta', '#bf9ed6'], cyan: ['-cyan', '#82c0c8'], white: ['-white', '#c2c9d4'],
     brightBlack: ['-bright-black', '#6c7689'], brightRed: ['-bright-red', '#e9a3a7'], brightGreen: ['-bright-green', '#b3d8a6'], brightYellow: ['-bright-yellow', '#ebd3a5'],
     brightBlue: ['-bright-blue', '#a1bde9'], brightMagenta: ['-bright-magenta', '#cfb3e2'], brightCyan: ['-bright-cyan', '#9dd0d6'], brightWhite: ['-bright-white', '#e3e7ee'],
+    // xterm 6 draws its own scrollbar from these; xterm 5 ignores them.
+    scrollbarSliderBackground: ['-scroll-thumb', '#3a4252'], scrollbarSliderHoverBackground: ['-scroll-hover', '#4e5869'], scrollbarSliderActiveBackground: ['-scroll-hover', '#4e5869'],
 };
 
 export const terminalTheme = (element) => {

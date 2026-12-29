@@ -25,7 +25,10 @@
 .ide-term-surface .xterm { block-size: 100%; touch-action: none; -webkit-touch-callout: none; }
 /* xterm re-renders rows when the selection changes; a touch that started on a removed row loses its move and end events. */
 .ide-term-surface .xterm-rows { pointer-events: none; }
+/* xterm 5 scrollbar; xterm 6 draws its own from the theme. */
 .ide-term-surface .xterm-viewport { scrollbar-color: var(--term-scroll-thumb, #3a4252) var(--_bg); }
+/* xterm 6 leaves its viewport on the stylesheet's black; match the theme instead. */
+.ide-term-surface .xterm-viewport { background-color: var(--_bg); }
 
 /* Touch selection handles and Copy button. */
 .term-selection-ui { position: absolute; inset: 0; direction: ltr; pointer-events: none; z-index: 5; }
